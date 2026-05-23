@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+nav {
+    background-image: url(../img/anh5.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    padding: 30px 10% 100px;
+
+    .don {
+        color: white;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+
+    }
+
+    .don1 {
+        display: flex;
+        gap: 10px;
+    }
+
+    .don2 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+
+        .don3 {
+            border-left: 1px solid white;
+            height: 20px;
+        }
+    }
+
+    .don4 {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 10px;
+    }
+
+    .line {
+        width: 1px;
+        height: 22px;
+        background: rgba(255, 255, 255, 0.4);
+    }
+
+    .don5 {
+        color: white;
+
+
+    }
+}
+.naruto{
+    padding: 30px 50px;
+    
+}

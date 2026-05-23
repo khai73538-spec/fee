@@ -1,0 +1,305 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    margin-top: 30px;
+    list-style: none;
+    width: 80%;
+}
+
+ul {
+    background-color: black;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    color: white;
+    gap: 20px;
+    margin: 50px 10%;
+
+    li {
+        list-style: none;
+    }
+}
+
+.ronaldo {
+    display: grid;
+    gap: 7px;
+    grid-template-columns: 1fr 1fr;
+    margin: 0 15%;
+
+    .box {
+        height: 300px;
+        position: relative;
+
+        .content {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            color: white;
+
+        }
+    }
+}
+
+.messi {
+    display: grid;
+    gap: 7px;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 15%;
+    margin-top: 10px;
+
+    .box {
+        height: 150px;
+        position: relative;
+
+        h1 {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            font-size: 16px;
+            color: white;
+        }
+    }
+}
+
+.read {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 20px;
+    min-height: 200px;
+    margin: 30px 15%;
+
+    .box1 {
+        grid-column: 1/3;
+        grid-row: 1/4;
+        border: 1px solid gray;
+        padding: 15px;
+
+        h1 {
+            position: relative;
+            font-size: 1.5rem;
+
+            &::after {
+                content: "";
+                position: absolute;
+                width: 170px;
+                border: 1px solid black;
+                bottom: 0;
+                left: 0;
+            }
+        }
+
+        hr {
+            width: 45%;
+            margin-top: 10px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+
+            .bon {
+                .row {
+                    position: relative;
+
+                    p {
+                        position: absolute;
+                        bottom: 0px;
+                        left: 0px;
+                        color: black;
+                        padding: 4px 8px;
+                        font-size: 12px;
+                        font-weight: bold;
+                    }
+
+                    .man {
+                        background-color: blue;
+                    }
+
+                    .man1 {
+                        background: rgb(21, 150, 75);
+                    }
+
+                    .man2 {
+                        background: rgb(210, 106, 174);
+                    }
+
+                    .man3 {
+                        background-color: rgb(220, 228, 101);
+                    }
+
+                }
+            }
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            color: white;
+            background-color: green;
+            margin-top: 20px;
+        }
+    }
+
+    .box2 {
+        border: 1px solid gray;
+        padding: 15px;
+        font-size: 25px;
+
+        h1 {
+            position: relative;
+            font-size: 1.5rem;
+
+            &::after {
+                content: "";
+                position: absolute;
+                width: 170px;
+                border: 1px solid black;
+                bottom: 0px;
+                left: 0px;
+            }
+        }
+
+        .dem {
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 40px;
+
+            .ro {
+                text-align: center;
+            }
+
+            i {
+                font-size: 2rem;
+                margin-bottom: 5px;
+            }
+        }
+    }
+
+    .box3 {
+        grid-row: 2/4;
+        border: 1px solid gray;
+        padding: 20px;
+
+        .ur {
+            display: grid;
+            gap: 20px;
+            margin-top: 10px;
+
+            .author {
+                display: flex;
+                gap: 20px;
+                align-items: center;
+
+                img {
+                    width: 70px;
+                    height: 70px;
+                    border-radius: 50%;
+                }
+            }
+        }
+    }
+
+    h1 {
+        position: relative;
+        font-size: 1.5rem;
+
+        &::after {
+            content: "";
+            position: absolute;
+            width: 170px;
+            border: 1px solid black;
+            bottom: 0px;
+            left: 0px;
+        }
+    }
+}
+
+.no {
+    background-color: rgb(203, 194, 194);
+    color: black;
+    padding: 10px;
+    margin: 30px 15%;
+
+    .no1 {
+        display: flex;
+        margin-top: 10px;
+        gap: 10px;
+
+        .no2 {
+            position: relative;
+
+            h5 {
+                position: absolute;
+                bottom: 10px;
+                text-align: center;
+                width: 100%;
+                color: aqua;
+            }
+        }
+    }
+
+    hr {
+        width: 110px;
+        border: 1px solid gray;
+    }
+
+}
+
+.con {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 15%;
+    .con1 {
+        grid-column: 1/3;
+        grid-row: 1/4;
+        border: 1px solid black;
+        padding: 10px;
+        .con2{
+            display: flex;
+            margin-top: 10px;
+            gap: 10px;
+            img {
+                width: 10%;
+            }
+        }
+        
+        h1 {
+            position: relative;
+            font-size: 1.5rem;
+
+            &::after {
+                content: "";
+                position: absolute;
+                width: 170px;
+                border: 1px solid black;
+                bottom: 0px;
+                left: 0px;
+            }
+        }
+
+
+    }
+    .con4 {
+        grid-column: 3/4;
+        grid-row: 1/3;
+        border: 1px solid black;
+    }
+}
